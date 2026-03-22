@@ -1,15 +1,99 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
-    <title>SGTC - Projeto SCM</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGTC - Sistema de Gestão de Tarefas</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Sistema de Gestão de Tarefas</h1>
-    <p>Projeto para demonstração de Git e GitHub</p>
+    <header class="topo">
+        <div class="container">
+            <div class="logo">SGTC</div>
+            <nav class="menu">
+                <a href="#">Início</a>
+                <a href="#">Recursos</a>
+                <a href="#">Equipe</a>
+                <a href="#">Contato</a>
+            </nav>
+        </div>
+    </header>
 
-    <div bakc>ESSA É UMA DIV</div>
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-texto">
+                    <span class="tag">Projeto ADS Anhanguera</span>
+                    <h1>Sistema de Gestão de Tarefas Colaborativas</h1>
+                    <p>
+                        Plataforma simples para organizar atividades, acompanhar o progresso
+                        da equipe e centralizar atualizações em um único ambiente.
+                    </p>
+                    <div class="botoes">
+                        <a href="#" class="btn principal">Começar agora</a>
+                        <a href="#" class="btn secundario">Saiba mais</a>
+                    </div>
+                </div>
 
-    <div>ESSA É OUTRA DIV</div>
+                <div class="hero-card">
+                    <h2>Status do Projeto</h2>
+                    <div class="status-item">
+                        <span>Tarefas concluídas</span>
+                        <strong>18</strong>
+                    </div>
+                    <div class="status-item">
+                        <span>Em andamento</span>
+                        <strong>6</strong>
+                    </div>
+                    <div class="status-item">
+                        <span>Novas solicitações</span>
+                        <strong>4</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="recursos">
+            <div class="container">
+                <h2 class="titulo-secao">Principais Recursos</h2>
+
+                <div class="cards">
+                    <div class="card">
+                        <h3>Organização</h3>
+                        <p>Centralização das tarefas em ambiente único, com melhor visibilidade do fluxo de trabalho.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Colaboração</h3>
+                        <p>Equipe acompanhando mudanças e atualizações de forma integrada e rastreável.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Controle</h3>
+                        <p>Versionamento dos artefatos e histórico das alterações realizadas no projeto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="painel">
+            <div class="container painel-box">
+                <div>
+                    <h2>Ambiente orientado à gestão de configuração</h2>
+                    <p>
+                        Este projeto foi desenvolvido para demonstrar, na prática, o uso do Git e do GitHub
+                        como ferramentas de controle de artefatos, versionamento e colaboração em software.
+                    </p>
+                </div>
+                <a href="#" class="btn principal">Ver repositório</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© 2026 - SGTC | Projeto de Software Avançado</p>
+        </div>
+    </footer>
 </body>
 </html>
